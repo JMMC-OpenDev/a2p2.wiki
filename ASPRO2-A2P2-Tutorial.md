@@ -7,10 +7,9 @@ Updated: 2018.12.18
 
 * Install or launch [ASPRO2](http://www.jmmc.fr/aspro), see [ASPRO2 documentation](http://www.jmmc.fr/twiki/bin/view/Jmmc/Software/JmmcAspro2) for more details
 
-* Install [A2P2](https://github.com/JMMC-OpenDev/a2p2/blob/master/README.rst#installation) from `PyPI`_ (recommended) using pip:
+* Install [A2P2](https://github.com/JMMC-OpenDev/a2p2/blob/master/README.rst#installation) using pip (recommended):
    ``pip install --upgrade [--user] a2p2``
 
-* Download the [ASPRO2 sample file](https://github.com/JMMC-OpenDev/a2p2/raw/master/doc/tutorial/Aspro2_sample_AO_on_SiriusB.asprox)
 
 ## Prepare your observation in ASPRO2
 * Start ASPRO2 using Java Web Start (``javaws``) or using the downloaded Aspro2-x.y.z.jar file, see [Up-to-date instructions](http://jmmc.fr/~swmgr/Aspro2/)
@@ -24,7 +23,7 @@ Notes:
 * to associate an AO / FT / GUIDE star to your SCIENCE / CALIBRATOR targets, use Drag & Drop from the AO / FT / Guide star to the corresponding SCIENCE / CALIBRATOR target
 
 
-For example, you can ``Load Observation`` the following [sample file](https://github.com/JMMC-OpenDev/a2p2/raw/master/doc/tutorial/Aspro2_sample_AO_on_SiriusB.asprox), that illustrates Sirius B observed using Sirius A as its AO star:
+For example, you can download the [ASPRO2 sample file](https://github.com/JMMC-OpenDev/a2p2/raw/master/doc/tutorial/Aspro2_sample_AO_on_SiriusB.asprox) and use the ``File / Load Observation`` action, that illustrates Sirius B observed using Sirius A as its AO star:
 
 <img alt="Aspro2 sample AO" src="https://github.com/JMMC-OpenDev/a2p2/blob/master/doc/tutorial/Aspro2-GroupAO-status.png"/>
 
@@ -41,19 +40,29 @@ At startup, A2P2 will connect to ASPRO2 SAMP Hub (interoperability enabled). It 
 
 
 ## Send OB from ASPRO2 to A2P2
-In ASPRO2, select the target you want to send to A2P2 (SCIENCE or CALIBRATOR stars) and use the `Send Obs. block(s) to A2p2` action in the `Interop` menu to let ASPRO 2 send a message to A2P2 with all your target information (OB):
+In ASPRO2, select the target you want to send to A2P2 (SCIENCE or CALIBRATOR stars) and use the `Interop | Send Obs. block(s) to A2p2` action to let ASPRO 2 send a message to A2P2 with all your target information (OB):
 
 <img alt="ASPRO2 send OB" src="https://github.com/JMMC-OpenDev/a2p2/blob/master/doc/tutorial/Aspro2-a2p2-SendOB.png"/>
 
 
 ## A2P2 Login
+When A2P2 receives an OB for the first time, A2P2 will detect which interferometer is used: VLTI or CHARA.
+For VLTI, A2P2 must connect to the ESO P2 (REST API) with the user credentials.
 
+To log in P2, just enter your user name & password (never stored or shared by A2P2):
 <img alt="A2P2 login" src="https://github.com/JMMC-OpenDev/a2p2/raw/master/doc/tutorial/A2P2_2_login.png"/>
+
+Note: for demonstration purposes, use the ESO P2 demo account:
+* user name: ``52052``
+* password: ``tutorial``
 
 
 ## A2P2 VLTI: Select Instrument & folder
+Once logged into ESO P2, A2P2 displays your offered instruments & folders (depending on your accepted Call for Proposals) to select the appropriate instrument (and period):
 
 <img alt="A2P2 select instrument" src="https://github.com/JMMC-OpenDev/a2p2/raw/master/doc/tutorial/A2P2_3_vlti_select_instrument.png"/>
+
+You can (optionaly) select a child folder to classify your OBs:
 
 <img alt="A2P2 select instrument folder" src="https://github.com/JMMC-OpenDev/a2p2/raw/master/doc/tutorial/A2P2_4_vlti_select_instrument_folder.png"/>
 
