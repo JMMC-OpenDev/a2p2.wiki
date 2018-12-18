@@ -63,7 +63,7 @@ In ASPRO2, select the target you want to send to A2P2 (SCIENCE or CALIBRATOR sta
 2 cases:
 * P2 Error:
 
-<img alt="P2 error" src="https://github.com/JMMC-OpenDev/a2p2/raw/master/doc/tutorial/A2P2_5_Error_P2.png"/>
+<img alt="P2 error" src="https://github.com/JMMC-OpenDev/a2p2/raw/master/doc/tutorial/A2P2_5_Error_P2.png" height="500"/>
 
 * P2 submitted:
 
