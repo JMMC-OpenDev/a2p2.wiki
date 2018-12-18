@@ -44,7 +44,31 @@ In ASPRO2, select the target you want to send to A2P2 (SCIENCE or CALIBRATOR sta
 <img alt="ASPRO2 send OB" src="https://github.com/JMMC-OpenDev/a2p2/blob/master/doc/tutorial/Aspro2-a2p2-SendOB.png"/>
 
 
-### TODO
+## A2P2 Login
+
+<img alt="A2P2 login" src="https://github.com/JMMC-OpenDev/a2p2/raw/master/doc/tutorial/A2P2_2_login.png"/>
+
+
+## A2P2 VLTI: Select Instrument & folder
+
+<img alt="A2P2 select instrument" src="https://github.com/JMMC-OpenDev/a2p2/raw/master/doc/tutorial/A2P2_3_vlti_select_instrument.png"/>
+
+<img alt="A2P2 select instrument folder" src="https://github.com/JMMC-OpenDev/a2p2/raw/master/doc/tutorial/A2P2_4_vlti_select_instrument_folder.png"/>
+
+
+## Send OB (2nd attempt)
+
+2 cases:
+* P2 Error:
+
+<img alt="P2 error" src="https://github.com/JMMC-OpenDev/a2p2/raw/master/doc/tutorial/A2P2_5_Error_P2.png"/>
+
+* P2 submitted:
+
+<img alt="P2 submitted" src="https://github.com/JMMC-OpenDev/a2p2/raw/master/doc/tutorial/A2P2_6_Info_P2_submitted.png"/>
+
+
+
 
 
 
