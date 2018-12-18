@@ -75,6 +75,7 @@ There are 2 cases:
 * P2 returns an Error:
 For example, "the magnitude -1.09" (Sirius A is the AO star) is invalid as P2 only accepts AO stars in [0..25] range:
 <img alt="P2 error" src="https://github.com/JMMC-OpenDev/a2p2/raw/master/doc/tutorial/A2P2_5_Error_P2.png" height="544"/>
+
 * P2 OB submitted:
 P2 validated the submitted OB and has saved it successfully:
 <img alt="P2 submitted" src="https://github.com/JMMC-OpenDev/a2p2/raw/master/doc/tutorial/A2P2_6_Info_P2_submitted.png" height="179"/>
