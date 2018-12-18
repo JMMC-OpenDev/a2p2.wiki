@@ -99,7 +99,7 @@ You can search for your OB and edit all its detailed or advanced settings to fix
 
 In conclusion:
 * **Please check that your observing blocks conform to the ESO Call for Proposal (object magnitudes, instrument & observation constraints ...)**
-* **ASPRO2 & A2P2 software generated Observing Blocks to ESO P2 without any warranty: this file must be corrected before submission**
+* **ASPRO2 & A2P2 software generated Observing Blocks to ESO P2 without any warranty: OBs must be corrected before final submission to ESO Phase 2**
 
 
 ### The End
