@@ -62,31 +62,45 @@ Once logged into ESO P2, A2P2 displays your offered instruments & folders (depen
 
 <img alt="A2P2 select instrument" src="https://github.com/JMMC-OpenDev/a2p2/raw/master/doc/tutorial/A2P2_3_vlti_select_instrument.png"/>
 
-You can (optionaly) select a child folder to classify your OBs:
+You can (optionally) select a child folder to classify your OBs:
 
 <img alt="A2P2 select instrument folder" src="https://github.com/JMMC-OpenDev/a2p2/raw/master/doc/tutorial/A2P2_4_vlti_select_instrument_folder.png"/>
 
 
 ## Send OB (2nd attempt)
+* In ASPRO2, use the `Interop | Send Obs. block(s) to A2p2` action again.
+* A2P2 handles the SAMP OB message, performs its validation (advanced ESO rules) and creates Observing Blocks (OB) in ESO P2 (via REST API).
 
-2 cases:
-* P2 Error:
-
+There are 2 cases:
+* P2 returns an Error:
+For example, "the magnitude -1.09" (Sirius A is the AO star) is invalid as P2 only accepts AO stars in [0..25] range:
 <img alt="P2 error" src="https://github.com/JMMC-OpenDev/a2p2/raw/master/doc/tutorial/A2P2_5_Error_P2.png" height="544"/>
-
-* P2 submitted:
-
+* P2 OB submitted:
+P2 validated the submitted OB and has saved it successfully:
 <img alt="P2 submitted" src="https://github.com/JMMC-OpenDev/a2p2/raw/master/doc/tutorial/A2P2_6_Info_P2_submitted.png" height="179"/>
 
 
 ## A2P2 Log
-
+Click on the ``LOG`` tabbed pane to show the complete log with detailed ESO P2 messages.
+In this screenshot, you can see all detailed GRAVITY setup (NDIT, polarization ...):
 <img alt="A2P2 log" src="https://github.com/JMMC-OpenDev/a2p2/raw/master/doc/tutorial/A2P2_7_log.png"/>
+
+PS: ESO P2 reports several warnings on seeing, CAL-SCI-CAL sequences ...) that are features not yet implemented either in A2P2 or P2 API (future improvements)
 
 
 ## P2 Web UI
+Finally you can open a web browser to open the ESO P2 web interface:
+* ESO P2: https://www.eso.org/p2/login
+* ESO P2 DEMO: https://www.eso.org/p2demo/login
 
 <img alt="P2 UI" src="https://github.com/JMMC-OpenDev/a2p2/blob/master/doc/tutorial/ESO_P2UI_gravity_OB.png"/>
 
+You can search for your OB and edit all its detailed or advanced settings to fix warnings & errors.
 
+In conclusion:
+* **Please check that your observing blocks conform to the ESO Call for Proposal (object magnitudes, instrument & observation constraints ...)**
+* **ASPRO2 & A2P2 software generated Observing Blocks to ESO P2 without any warranty: this file must be corrected before submission**
+
+
+### The End
 That's all folks !
