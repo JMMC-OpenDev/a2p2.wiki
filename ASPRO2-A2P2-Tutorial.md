@@ -1,7 +1,8 @@
 ASPRO2 & A2P2 Tutorial
 ======================
 
-Updated: 2018.12.18
+Updated: 
+* 2018.12.18 - first tutorial for VLTI use case
 
 ## Prerequisites
 
