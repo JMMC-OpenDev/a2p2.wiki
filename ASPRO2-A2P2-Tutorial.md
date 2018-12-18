@@ -22,6 +22,14 @@ Notes:
 * to associate an AO / FT / GUIDE star to your SCIENCE / CALIBRATOR targets, use Drag & Drop from the AO / FT / Guide star to the corresponding SCIENCE / CALIBRATOR target
 
 
+For example, you can ``Load Observation`` the following [sample file](https://github.com/JMMC-OpenDev/a2p2/raw/master/doc/tutorial/Aspro2_sample_AO_on_SiriusB.asprox), that illustrates Sirius B observed using Sirius A as its AO star:
+
+<img alt="Aspro2 sample AO" src="https://github.com/JMMC-OpenDev/a2p2/blob/master/doc/tutorial/Aspro2-GroupAO-status.png"/>
+
+
+Note: the Status messages gives observation details (AO in use with the proper AO target).
+
+
 ## Start A2P2
 Just type ``a2p2`` and the A2P2 GUI should be displayed:
 
