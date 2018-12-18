@@ -15,12 +15,11 @@ ASPRO2 & A2P2 Tutorial
 * Define your setup (interferometer, period, configuration, instrument setup...)
 * Define your targets (SCIENCE, CALIBRATORS) and optionally their ancillary stars (AO, FT, GUIDE stars) using the Target Editor:
 
-
 <img alt="Aspro2 Target Group AO" src="https://github.com/JMMC-OpenDev/a2p2/blob/master/doc/tutorial/Aspro2-GroupAO.png"/>
 
 Notes:
-* to mark a target as AO / FT / GUIDE stars, just select it and either click on the corresponding group(s) (AO star, FT star, GUIDE star) or use Drag & Drop from the left tree (SCIENCE / CALIBRATOR targets) to the middle tree (Target groups with their associated targets)
-* to associate an AO / FT / GUIDE star to your SCIENCE / CALIBRATOR targets, use Drag & Drop from the AO / FT / GUIDE star to the corresponding SCIENCE / CALIBRATOR target
+* to mark a target as AO / FT / GUIDE stars, just select it and either click on the corresponding Group(s) (AO star, FT star, Guide star) or use Drag & Drop from the tree on the left (SCIENCE / CALIBRATOR targets) to the Group in the tree on the middle (Target groups with their associated targets)
+* to associate an AO / FT / GUIDE star to your SCIENCE / CALIBRATOR targets, use Drag & Drop from the AO / FT / Guide star to the corresponding SCIENCE / CALIBRATOR target
 
 
 ## Start A2P2
@@ -28,7 +27,13 @@ Just type ``a2p2`` and the A2P2 GUI should be displayed:
 
 <img alt="A2P2 started" src="https://github.com/JMMC-OpenDev/a2p2/blob/master/doc/tutorial/A2P2_1_start.png"/>
 
+At startup, A2P2 will connect to ASPRO2 SAMP Hub (interoperability enabled). It is indicated in the bottom right corner by 'SAMP: connected'.
 
+
+## Send OB from ASPRO2 to A2P2
+In ASPRO2, select the target you want to send to A2P2 (SCIENCE or CALIBRATOR stars) and use the `Send Obs. block(s) to A2p2` action in the `Interop` menu to let ASPRO 2 send a message to A2P2 with all your target information (OB):
+
+<img alt="ASPRO2 send OB" src="https://github.com/JMMC-OpenDev/a2p2/blob/master/doc/tutorial/Aspro2-a2p2-SendOB.png"/>
 
 
 ### TODO
