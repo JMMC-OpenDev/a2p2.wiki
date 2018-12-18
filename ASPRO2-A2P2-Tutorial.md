@@ -1,3 +1,7 @@
+<style>
+img .maxH { max-height:50%; }
+</style>
+
 ASPRO2 & A2P2 Tutorial
 ======================
 
@@ -61,11 +65,11 @@ In ASPRO2, select the target you want to send to A2P2 (SCIENCE or CALIBRATOR sta
 2 cases:
 * P2 Error:
 
-<img alt="P2 error" src="https://github.com/JMMC-OpenDev/a2p2/raw/master/doc/tutorial/A2P2_5_Error_P2.png"/>
+<img class="maxH" alt="P2 error" src="https://github.com/JMMC-OpenDev/a2p2/raw/master/doc/tutorial/A2P2_5_Error_P2.png"/>
 
 * P2 submitted:
 
-<img alt="P2 submitted" src="https://github.com/JMMC-OpenDev/a2p2/raw/master/doc/tutorial/A2P2_6_Info_P2_submitted.png"/>
+<img class="maxH" alt="P2 submitted" src="https://github.com/JMMC-OpenDev/a2p2/raw/master/doc/tutorial/A2P2_6_Info_P2_submitted.png" style="max-height:100%"/>
 
 
 ## A2P2 Log
