@@ -13,15 +13,18 @@ Updated:
 
 
 ## Prepare your observation in ASPRO2
-* Start ASPRO2 using Java Web Start (``javaws``) or using the downloaded Aspro2-x.y.z.jar file, see [Up-to-date instructions](http://jmmc.fr/~swmgr/Aspro2/)
-* Define your setup (interferometer, period, configuration, instrument setup...)
-* Define your targets (SCIENCE, CALIBRATORS) and optionally their ancillary stars (AO, FT, GUIDE stars) using the Target Editor:
+* Start ASPRO2 using Java Web Start (``javaws``) or using the downloaded Aspro2-x.y.z.jar file, see [Up-to-date instructions](http://jmmc.fr/~swmgr/Aspro2/);
+* Define your setup (interferometer, period, configuration, instrument setup...);
+* Define your targets (SCIENCE, CALIBRATORS) as usual;
+* Eventually, add Adaptive Optics (AO), Fringe Tracker (FT) and/or Guide Stars in the list, then place them in the AO, FT or GUIDE "group" using the new Group panel of Aspro's Target Editor:
 
 <img alt="Aspro2 Target Group AO" src="https://github.com/JMMC-OpenDev/a2p2/blob/master/doc/tutorial/Aspro2-GroupAO.png"/>
 
+One can associate an AO, FT or Guide star to each SCIENCE or CALIBRATOR object. This ancillary information will be propagated in the ESO Observing Block (OB) by a2p2.
+
 Notes:
-* to mark a target as AO / FT / GUIDE stars, just select it and either click on the corresponding Group(s) (AO star, FT star, Guide star) or use Drag & Drop from the tree on the left (SCIENCE / CALIBRATOR targets) to the Group in the tree on the middle (Target groups with their associated targets)
-* to associate an AO / FT / GUIDE star to your SCIENCE / CALIBRATOR targets, use Drag & Drop from the AO / FT / Guide star to the corresponding SCIENCE / CALIBRATOR target
+* to mark a target as AO / FT / GUIDE stars, just select it and either click on the corresponding Group(s) (AO star, FT star, Guide star) or use Drag & Drop from the tree on the left (SCIENCE / CALIBRATOR targets) to the Group in the tree on the middle (Target groups with their associated targets).
+* to associate an AO / FT / GUIDE star to your SCIENCE / CALIBRATOR targets, use Drag & Drop from the AO / FT / Guide star to the corresponding SCIENCE / CALIBRATOR target.
 
 
 For example, you can download the [ASPRO2 sample file](https://github.com/JMMC-OpenDev/a2p2/raw/master/doc/tutorial/Aspro2_sample_AO_on_SiriusB.asprox) and use the ``File / Load Observation`` action, that illustrates Sirius B observed using Sirius A as its AO star:
@@ -75,7 +78,7 @@ You can (optionally) select a child folder to classify your OBs:
 There are 2 cases:
 * P2 returns an Error:
 For example, "the magnitude -1.09" (Sirius A is the AO star) is invalid as P2 only accepts AO stars in [0..25] range:
-<img alt="P2 error" src="https://github.com/JMMC-OpenDev/a2p2/raw/master/doc/tutorial/A2P2_5_Error_P2.png" height="544"/>
+<img alt="P2 error" src="https://github.com/JMMC-OpenDev/a2p2/raw/master/doc/tutorial/A2P2_5_Error_P2.png" height="544"/> (To check further the example, pretend that Sirius A has magnitude 0 in all bands and submit again.)
 
 * P2 OB submitted:
 P2 validated the submitted OB and has saved it successfully:
@@ -102,7 +105,7 @@ You can search for your OB and edit all its detailed or advanced settings to fix
 In conclusion:
 * **Please check that your observing blocks conform to the ESO Call for Proposal (object magnitudes, instrument & observation constraints ...)**
 * **ASPRO2 & A2P2 software generated Observing Blocks to ESO P2 without any warranty: OBs must be corrected before final submission to ESO Phase 2**
-
+* Please submit issues on this GitHub page if you find a bug!
 
 ### The End
 That's all folks !
