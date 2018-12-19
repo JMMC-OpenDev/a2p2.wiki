@@ -11,6 +11,9 @@ Updated:
 * Install [A2P2](https://github.com/JMMC-OpenDev/a2p2/blob/master/README.rst#installation) using pip (recommended):
    ``pip install --upgrade [--user] a2p2``
 
+Note: JMMC recommends using the latest ASPRO2 Beta with A2P2: 
+http://jmmc.fr/~betaswmgr/Aspro2/
+
 
 ## Prepare your observation in ASPRO2
 * Start ASPRO2 using Java Web Start (``javaws``) or using the downloaded Aspro2-x.y.z.jar file, see [Up-to-date instructions](http://jmmc.fr/~swmgr/Aspro2/);
